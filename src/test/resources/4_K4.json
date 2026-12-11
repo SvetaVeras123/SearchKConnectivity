@@ -1,0 +1,283 @@
+{
+  "vertexCount": 13,
+  "edgeCount": 24,
+  "isDirect": false,
+  "vertexList": [
+    {
+      "id": 1,
+      "weight": 0,
+      "label": "1",
+      "xCoordinate": -293,
+      "yCoordinate": -128,
+      "color": "GRAY"
+    },
+    {
+      "id": 2,
+      "weight": 0,
+      "label": "2",
+      "xCoordinate": -154,
+      "yCoordinate": 15,
+      "color": "GRAY"
+    },
+    {
+      "id": 3,
+      "weight": 0,
+      "label": "3",
+      "xCoordinate": -10,
+      "yCoordinate": 154,
+      "color": "GRAY"
+    },
+    {
+      "id": 4,
+      "weight": 0,
+      "label": "4",
+      "xCoordinate": -11,
+      "yCoordinate": -128,
+      "color": "GRAY"
+    },
+    {
+      "id": 5,
+      "weight": 0,
+      "label": "5",
+      "xCoordinate": -295,
+      "yCoordinate": 155,
+      "color": "GRAY"
+    },
+    {
+      "id": 6,
+      "weight": 0,
+      "label": "6",
+      "xCoordinate": -208,
+      "yCoordinate": -98,
+      "color": "GRAY"
+    },
+    {
+      "id": 7,
+      "weight": 0,
+      "label": "7",
+      "xCoordinate": -267,
+      "yCoordinate": -42,
+      "color": "GRAY"
+    },
+    {
+      "id": 8,
+      "weight": 0,
+      "label": "8",
+      "xCoordinate": -98,
+      "yCoordinate": -97,
+      "color": "GRAY"
+    },
+    {
+      "id": 9,
+      "weight": 0,
+      "label": "9",
+      "xCoordinate": -42,
+      "yCoordinate": -41,
+      "color": "GRAY"
+    },
+    {
+      "id": 10,
+      "weight": 0,
+      "label": "10",
+      "xCoordinate": -266,
+      "yCoordinate": 70,
+      "color": "GRAY"
+    },
+    {
+      "id": 11,
+      "weight": 0,
+      "label": "11",
+      "xCoordinate": -209,
+      "yCoordinate": 126,
+      "color": "GRAY"
+    },
+    {
+      "id": 12,
+      "weight": 0,
+      "label": "12",
+      "xCoordinate": -97,
+      "yCoordinate": 126,
+      "color": "GRAY"
+    },
+    {
+      "id": 13,
+      "weight": 0,
+      "label": "13",
+      "xCoordinate": -41,
+      "yCoordinate": 70,
+      "color": "GRAY"
+    }
+  ],
+  "edgeList": [
+    {
+      "source": 1,
+      "target": 7,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 1,
+      "target": 6,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 6,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 7,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 7,
+      "target": 6,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 8,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 9,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 4,
+      "target": 9,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 8,
+      "target": 4,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 4,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 13,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 12,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 12,
+      "target": 3,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 3,
+      "target": 13,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 13,
+      "target": 12,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 11,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 10,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 5,
+      "target": 11,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 5,
+      "target": 10,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 5,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    }
+  ],
+  "isNamed": false,
+  "name": null
+}
