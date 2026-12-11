@@ -1,0 +1,122 @@
+{
+  "vertexCount": 6,
+  "edgeCount": 9,
+  "isDirect": false,
+  "vertexList": [
+    {
+      "id": 1,
+      "weight": 0,
+      "label": "1",
+      "xCoordinate": 518,
+      "yCoordinate": 551,
+      "color": "GRAY"
+    },
+    {
+      "id": 2,
+      "weight": 0,
+      "label": "2",
+      "xCoordinate": 748,
+      "yCoordinate": 546,
+      "color": "GRAY"
+    },
+    {
+      "id": 3,
+      "weight": 0,
+      "label": "3",
+      "xCoordinate": 970,
+      "yCoordinate": 546,
+      "color": "GRAY"
+    },
+    {
+      "id": 4,
+      "weight": 0,
+      "label": "4",
+      "xCoordinate": 519,
+      "yCoordinate": 773,
+      "color": "GRAY"
+    },
+    {
+      "id": 5,
+      "weight": 0,
+      "label": "5",
+      "xCoordinate": 748,
+      "yCoordinate": 772,
+      "color": "GRAY"
+    },
+    {
+      "id": 6,
+      "weight": 0,
+      "label": "6",
+      "xCoordinate": 976,
+      "yCoordinate": 785,
+      "color": "GRAY"
+    }
+  ],
+  "edgeList": [
+    {
+      "source": 1,
+      "target": 4,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 1,
+      "target": 5,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 6,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 2,
+      "target": 5,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 4,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 1,
+      "target": 6,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 3,
+      "target": 6,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 3,
+      "target": 5,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    }
+  ],
+  "isNamed": false,
+  "name": null
+}

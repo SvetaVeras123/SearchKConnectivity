@@ -3,6 +3,8 @@
   <component name="PyFrameworksConfiguration">
     <configurations>
       <StoredFrameworkConfiguration moduleId="SearchKConnectivity" />
+      <StoredFrameworkConfiguration moduleId="SearchKConnectivity.test" />
+      <StoredFrameworkConfiguration moduleId="SearchKConnectivity.main" />
     </configurations>
   </component>
 </project>

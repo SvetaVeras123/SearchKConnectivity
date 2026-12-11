@@ -1,0 +1,79 @@
+{
+  "vertexCount": 5,
+  "edgeCount": 4,
+  "isDirect": false,
+  "vertexList": [
+    {
+      "id": 1,
+      "weight": 0,
+      "label": "1",
+      "xCoordinate": 675,
+      "yCoordinate": 464,
+      "color": "GRAY"
+    },
+    {
+      "id": 2,
+      "weight": 0,
+      "label": "2",
+      "xCoordinate": 902,
+      "yCoordinate": 604,
+      "color": "GRAY"
+    },
+    {
+      "id": 3,
+      "weight": 0,
+      "label": "3",
+      "xCoordinate": 1146,
+      "yCoordinate": 789,
+      "color": "GRAY"
+    },
+    {
+      "id": 4,
+      "weight": 0,
+      "label": "4",
+      "xCoordinate": 1132,
+      "yCoordinate": 405,
+      "color": "GRAY"
+    },
+    {
+      "id": 5,
+      "weight": 0,
+      "label": "5",
+      "xCoordinate": 644,
+      "yCoordinate": 829,
+      "color": "GRAY"
+    }
+  ],
+  "edgeList": [
+    {
+      "source": 1,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 5,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 4,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    },
+    {
+      "source": 3,
+      "target": 2,
+      "weight": 0,
+      "label": "",
+      "color": "GRAY"
+    }
+  ],
+  "isNamed": false,
+  "name": null
+}
