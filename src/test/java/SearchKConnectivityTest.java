@@ -128,5 +128,17 @@ public class SearchKConnectivityTest {
         assertThat(characteristic.run(graph)).isEqualTo(3);
     }
 
+    @Test
+    public void test_empty_graph() throws FileNotFoundException {
+        var graph = FileLoader.loadGraphFromJson("src/test/resources/empty.json");
+        assertThat(characteristic.run(graph)).isEqualTo(0);
+    }
+
+    @Test
+    public void test_K16_graph() throws FileNotFoundException {
+        var graph = FileLoader.loadGraphFromJson("src/test/resources/K16.json");
+        assertThat(characteristic.run(graph)).isEqualTo(15);
+    }
+
 
 }
